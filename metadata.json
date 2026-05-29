@@ -1,0 +1,6 @@
+{
+  "name": "Detectiva",
+  "description": "Cyberpunk Digital Twin Hazard Monitoring System featuring live 3D room, real-time telemetry, IoT data receiver, and Gemini-powered tactical risk assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
